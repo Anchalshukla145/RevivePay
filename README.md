@@ -46,8 +46,7 @@ All payment processing in the MVP is simulated using a mock payment gateway. No 
 
 The RevivePay login interface provides a polished entry point into the merchant operations dashboard.
 
-![RevivePay Login](screenshots/login.png)
-
+<img src="screenshots/Screenshot 2026-08-25 234826.png" alt="RevivePay Login" />
 > **Screenshot Holder:** Add your Login page screenshot at `screenshots/login.png`.
 
 ---
@@ -56,8 +55,7 @@ The RevivePay login interface provides a polished entry point into the merchant 
 
 The main dashboard gives merchants an immediate overview of revenue currently at risk and revenue already recovered.
 
-![RevivePay Dashboard](screenshots/dashboard.png)
-
+<img src="screenshots/Screenshot 2026-08-25 234803.png" alt="RevivePay Dashboard" />
 > **Screenshot Holder:** Add your Dashboard screenshot at `screenshots/dashboard.png`.
 
 ---
@@ -66,18 +64,16 @@ The main dashboard gives merchants an immediate overview of revenue currently at
 
 The payment analysis screen combines payment information, customer history, failure reasoning, AI recommendations, confidence, and expected recovery value.
 
-![AI Recovery Analysis](screenshots/payment-analysis.png)
-
+<img src="screenshots/Screenshot 2026-08-25 234810.png" alt="AI Recovery Analysis" />
 > **Screenshot Holder:** Add your Payment Analysis screenshot at `screenshots/payment-analysis.png`.
 
 ---
 
 ### 4. Recovery Execution
 
-The recovery workflow demonstrates how RevivePay moves from AI recommendation to policy validation and finally to mock payment execution.
+The recovery workflow demonstrates how RevivePay moves from AI recommendation to policy validation and finally to mock payment activity.
 
-![Recovery Execution](screenshots/recovery-execution.png)
-
+<img src="screenshots/Screenshot 2026-08-25 234819.png" alt="Recovery Execution" />
 > **Screenshot Holder:** Add your Recovery Execution screenshot at `screenshots/recovery-execution.png`.
 
 ---
